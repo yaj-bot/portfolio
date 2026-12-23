@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GRN on Mobile at Ula | Yajur Bawa</title>
+<title>Real-time warehouse inward at Ula | Yajur Bawa</title>
 <meta name="description" content="How Yajur Bawa replaced a daily batch upload process with a real-time mobile GRN app at Ula.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -29,7 +29,7 @@
   flex:1;
   padding:14px 20px;
   font-size:0.82rem;font-weight:600;
-  text-transform:uppercase;letter-spacing:0.12em;
+  
   background:none;border:none;cursor:pointer;
   color:var(--taupe);
   transition:background .18s, color .18s;
@@ -58,8 +58,8 @@
 }
 
 .scene-label{
-  font-size:0.7rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.14em;color:var(--taupe);
+  font-size:0.7rem;font-weight:600;
+  color:var(--taupe);
   margin-bottom:16px;
 }
 
@@ -107,7 +107,7 @@
 }
 .item-box .item-name{
   font-size:0.6rem;color:var(--taupe);font-weight:600;
-  text-transform:uppercase;letter-spacing:0.05em;
+  letter-spacing:0.05em;
   margin-top:2px;
 }
 
@@ -126,11 +126,11 @@
   padding:12px 16px;
 }
 .status-card .s-label{
-  font-size:0.68rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.12em;color:var(--taupe);margin-bottom:6px;
+  font-size:0.68rem;font-weight:600;
+  color:var(--taupe);margin-bottom:6px;
 }
 .status-card .s-val{
-  font-family:"Newsreader",Georgia,serif;
+  font-family:var(--display);
   font-size:1.5rem;color:var(--ink);letter-spacing:-0.01em;
 }
 .status-card.alert .s-val{color:var(--ember)}
@@ -138,7 +138,7 @@
 
 /* ── invisible clock ──────────────────────────── */
 .invisible-clock{
-  background:var(--ink);
+  background:var(--teal);
   border-radius:8px;
   padding:14px 18px;
   display:flex;align-items:center;justify-content:space-between;
@@ -146,11 +146,12 @@
   gap:12px;
 }
 .clock-label{
-  font-size:0.75rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.12em;color:rgba(255,255,255,0.5);
+  font-size:0.75rem;font-weight:600;
+  color:rgba(255,255,255,0.5);
 }
 .clock-val{
-  font-family:"Newsreader",Georgia,serif;
+  white-space:nowrap;
+  font-family:var(--display);
   font-size:1.8rem;color:#ff6b4a;letter-spacing:-0.01em;
   font-variant-numeric:tabular-nums;
 }
@@ -169,8 +170,8 @@
   margin-bottom:20px;
 }
 .grn-panel-title{
-  font-size:0.75rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.12em;color:var(--taupe);margin-bottom:14px;
+  font-size:0.75rem;font-weight:600;
+  color:var(--taupe);margin-bottom:14px;
 }
 .grn-rows{}
 .grn-row{
@@ -183,7 +184,7 @@
 .grn-row .gr-icon{font-size:1.2rem;width:28px;text-align:center}
 .grn-row .gr-name{flex:1;color:var(--ink);font-weight:500}
 .grn-row .gr-qty{
-  font-family:"Newsreader",Georgia,serif;
+  font-family:var(--display);
   font-size:1.1rem;color:var(--taupe);
   min-width:60px;text-align:right;
 }
@@ -227,7 +228,7 @@
   border-radius:10px;
   padding:20px 24px;
   margin-top:16px;
-  border-left:4px solid;
+  border:1px solid;
 }
 .result-banner.old-result{
   background:#fff5f2;border-color:var(--ember);
@@ -304,7 +305,7 @@
 
   <section class="detail-head">
     <div class="container">
-      <a class="back" href="projects.html">&larr; All projects</a>
+      <a class="back" href="projects.html">All projects</a>
       <p class="eyebrow">Supply chain &middot; Mobile</p>
       <h1>Real-time warehouse inward at Ula</h1>
       <p class="tagline">Stock arrived at the warehouse at 11am and sat invisible to customers until 5pm. A mobile app for receiver workers closed that gap to seconds.</p>
@@ -313,7 +314,7 @@
 
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">The problem</div>
         <div class="block-body">
           <p>When a supplier truck pulled up at an Ula warehouse, the goods did not exist as far as the system was concerned. A receiver worker would log the inward on an AppSheet tool, which collated all the day's GRNs into an Excel file. At four or five in the evening, each warehouse admin would send that file to head office. Someone there would upload it manually into the inventory table. Only then would stock levels update, and only then could customers buy.</p>
@@ -323,11 +324,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">My role</div>
         <div class="block-body">
           <p>I owned this end to end as the sole PM. That meant the discovery, the design, working with engineering on the backend integration, and the rollout. The rollout piece was not a handoff. I flew to Indonesia and ran training sessions in person at three warehouses, watching workers use the app in real conditions and collecting feedback on the ground. What I heard there shaped several changes before the full network went live.</p>
@@ -336,11 +335,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">Approach</div>
         <div class="block-body">
           <p>The fix was conceptually simple: replace the batch process with a mobile app that writes directly to the inventory table. No intermediary file, no manual upload, no end-of-day cutoff. A receiver worker scans a barcode, confirms quantities, submits the GRN, and the count goes live immediately.</p>
@@ -431,7 +428,7 @@
               </div>
 
               <div class="warehouse-scene">
-                <div class="scene-label">Truck at the dock — tap each item to scan</div>
+                <div class="scene-label">Truck at the dock: tap each item to scan</div>
                 <div class="truck-area">
                   <div class="truck-icon">🚛</div>
                   <div class="items-grid" id="itemsGrid">
@@ -445,13 +442,13 @@
               </div>
 
               <div class="grn-panel">
-                <div class="grn-panel-title">GRN — Goods Receipt Note</div>
+                <div class="grn-panel-title">GRN (Goods Receipt Note)</div>
                 <div class="grn-rows" id="grnRows">
-                  <div class="grn-row pending" id="row0"><span class="gr-icon">📦</span><span class="gr-name">Rice 5kg</span><span class="gr-qty">— units</span></div>
-                  <div class="grn-row pending" id="row1"><span class="gr-icon">🧴</span><span class="gr-name">Cooking Oil</span><span class="gr-qty">— units</span></div>
-                  <div class="grn-row pending" id="row2"><span class="gr-icon">🧂</span><span class="gr-name">Sugar 1kg</span><span class="gr-qty">— units</span></div>
-                  <div class="grn-row pending" id="row3"><span class="gr-icon">🥫</span><span class="gr-name">Instant Noodles</span><span class="gr-qty">— units</span></div>
-                  <div class="grn-row pending" id="row4"><span class="gr-icon">🧻</span><span class="gr-name">Tissue</span><span class="gr-qty">— units</span></div>
+                  <div class="grn-row pending" id="row0"><span class="gr-icon">📦</span><span class="gr-name">Rice 5kg</span><span class="gr-qty">0 units</span></div>
+                  <div class="grn-row pending" id="row1"><span class="gr-icon">🧴</span><span class="gr-name">Cooking Oil</span><span class="gr-qty">0 units</span></div>
+                  <div class="grn-row pending" id="row2"><span class="gr-icon">🧂</span><span class="gr-name">Sugar 1kg</span><span class="gr-qty">0 units</span></div>
+                  <div class="grn-row pending" id="row3"><span class="gr-icon">🥫</span><span class="gr-name">Instant Noodles</span><span class="gr-qty">0 units</span></div>
+                  <div class="grn-row pending" id="row4"><span class="gr-icon">🧻</span><span class="gr-name">Tissue</span><span class="gr-qty">0 units</span></div>
                 </div>
               </div>
 
@@ -475,11 +472,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">What shipped</div>
         <div class="block-body">
           <p>A mobile app that let receiver workers scan incoming goods, confirm quantities, and submit a GRN in under a minute. The moment they hit submit, inventory updated. No batch, no file, no upload window.</p>
@@ -489,11 +484,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">What I learned</div>
         <div class="block-body">
           <p>The technology was the easy part. A direct backend integration is a solved problem. The hard part was changing a habit in people for whom the old process was not broken. Blue-collar workers had a system that was someone else's headache, and giving them a new tool meant taking on their skepticism directly.</p>
@@ -506,8 +499,8 @@
   <section class="block">
     <div class="container">
       <div class="proj-nav">
-        <a href="automate-procurement.html">&larr; Previous: Procurement Automation</a>
-        <a href="project-c.html">Next: Project C &rarr;</a>
+        <a href="automate-procurement.html">Previous: Procurement Automation</a>
+        <a href="project-c.html">Next: Customer data platform</a>
       </div>
     </div>
   </section>
@@ -519,18 +512,13 @@
     <h2>Let's talk.</h2>
     <p>The fastest way to reach me is email. I read everything and reply to most of it.</p>
     <div class="footer-links">
-      <a href="mailto:bawayajur@gmail.com">Gmail</a>
+      <a href="mailto:bawayajur@gmail.com">bawayajur@gmail.com</a>
       <a href="https://www.linkedin.com/in/yajur-bawa" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/yaj-bot/portfolio" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <div class="footer-base">
-      <span>Yajur Bawa</span>
-      <span>Built in 2026. Still iterating, like everything else.</span>
     </div>
   </div>
 </footer>
 
-<script src="app.js"></script>
 <script>
 // ── mode toggle ──────────────────────────────────────
 function setMode(mode) {
@@ -656,7 +644,7 @@ function resetNew() {
     const row = document.getElementById('row' + i);
     row.classList.remove('scanned');
     row.classList.add('pending');
-    row.querySelector('.gr-qty').textContent = '— units';
+    row.querySelector('.gr-qty').textContent = '0 units';
   }
 
   document.getElementById('newClock').textContent = '0s';

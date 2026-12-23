@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Customer Data Platform at Sprinklr | Yajur Bawa</title>
+<title>Customer data platform at Sprinklr | Yajur Bawa</title>
 <meta name="description" content="How Yajur Bawa built a customer data platform at Sprinklr that consolidated fragmented signals into a single health view for field teams and leadership.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -21,8 +21,8 @@
   padding:28px 24px;
 }
 .flow-label{
-  font-size:0.72rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.13em;color:var(--taupe);margin-bottom:20px;
+  font-size:0.85rem;font-weight:600;
+  color:var(--taupe);margin-bottom:20px;
 }
 .flow-sources{
   display:grid;
@@ -40,9 +40,8 @@
   font-size:0.82rem;
   color:var(--ink);
 }
-.flow-source .fs-icon{font-size:1.2rem;margin-bottom:6px}
 .flow-source .fs-name{font-weight:600;margin-bottom:2px}
-.flow-source .fs-type{font-size:0.72rem;color:var(--taupe)}
+.flow-source .fs-type{font-size:0.85rem;color:var(--taupe)}
 
 .flow-arrow{
   text-align:center;
@@ -52,7 +51,7 @@
 }
 
 .flow-platform{
-  background:var(--ink);
+  background:var(--teal);
   border-radius:8px;
   padding:16px 20px;
   display:flex;align-items:center;justify-content:space-between;
@@ -63,7 +62,7 @@
   font-size:0.82rem;font-weight:600;color:#fff;
 }
 .fp-sub{
-  font-size:0.72rem;color:rgba(255,255,255,0.5);margin-top:2px;
+  font-size:0.85rem;color:rgba(255,255,255,0.5);margin-top:2px;
 }
 .fp-outputs{
   display:flex;gap:8px;flex-wrap:wrap;
@@ -72,12 +71,11 @@
   background:rgba(255,255,255,0.1);
   border-radius:6px;
   padding:5px 10px;
-  font-size:0.72rem;font-weight:600;
+  font-size:0.85rem;font-weight:600;
   color:rgba(255,255,255,0.8);
-  text-transform:uppercase;letter-spacing:0.09em;
 }
 .fp-output.highlight{
-  background:var(--ember);color:#fff;
+  background:rgba(255,255,255,0.1);color:#fff;
 }
 
 /* ── persona cards ────────────────────────────── */
@@ -96,8 +94,8 @@
   background:var(--surface);
 }
 .persona-card .pc-role{
-  font-size:0.7rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.13em;color:var(--ember);margin-bottom:8px;
+  font-size:0.85rem;font-weight:600;
+  color:var(--taupe);margin-bottom:8px;
 }
 .persona-card .pc-title{
   font-weight:600;font-size:0.95rem;color:var(--ink);margin-bottom:8px;
@@ -123,7 +121,7 @@
 }
 .tl-dot{
   width:12px;height:12px;border-radius:50%;
-  background:var(--ember);flex-shrink:0;
+  background:var(--ink);flex-shrink:0;
   margin-top:3px;
 }
 .tl-line{
@@ -134,8 +132,8 @@
 .tl-item:last-child .tl-line{display:none}
 .tl-body{}
 .tl-phase{
-  font-size:0.7rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.13em;color:var(--taupe);margin-bottom:6px;
+  font-size:0.85rem;font-weight:600;
+  color:var(--taupe);margin-bottom:6px;
 }
 .tl-title{
   font-weight:600;font-size:0.97rem;color:var(--ink);margin-bottom:6px;
@@ -147,14 +145,14 @@
 /* ── award callout ────────────────────────────── */
 .award-block{
   margin-top:28px;
-  border-left:3px solid var(--ember);
+  border-top:2px solid var(--ink);
   padding:16px 20px;
   background:var(--surface);
-  border-radius:0 8px 8px 0;
+  border-radius:0;
 }
 .award-block .ab-label{
-  font-size:0.7rem;font-weight:600;text-transform:uppercase;
-  letter-spacing:0.13em;color:var(--ember);margin-bottom:6px;
+  font-size:0.85rem;font-weight:600;
+  color:var(--taupe);margin-bottom:6px;
 }
 .award-block .ab-text{
   font-size:0.95rem;color:var(--ink);line-height:1.6;
@@ -178,7 +176,7 @@
 
   <section class="detail-head">
     <div class="container">
-      <a class="back" href="projects.html">&larr; All projects</a>
+      <a class="back" href="projects.html">All projects</a>
       <p class="eyebrow">B2B SaaS &middot; Data platform</p>
       <h1>Customer data platform at Sprinklr</h1>
       <p class="tagline">Sprinklr's field teams were flying blind. Customer data lived in five different places, so nobody looked at it until a renewal was already at risk. I built the platform that changed that.</p>
@@ -187,7 +185,7 @@
 
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">The problem</div>
         <div class="block-body">
           <p>Sprinklr is a complex enterprise platform spanning more than twenty products. Every customer generates signals across all of them: purchases logged in Salesforce, product consumption coming from the platform itself, support tickets in a separate module, and health scores filled in manually by success managers in Excel and processed later. No single person had a coherent view of any of it.</p>
@@ -197,22 +195,18 @@
             <div class="flow-label">Where data lived before</div>
             <div class="flow-sources">
               <div class="flow-source">
-                <div class="fs-icon">📊</div>
                 <div class="fs-name">Salesforce</div>
                 <div class="fs-type">Purchase and ARR data</div>
               </div>
               <div class="flow-source">
-                <div class="fs-icon">⚙️</div>
                 <div class="fs-name">Sprinklr platform</div>
                 <div class="fs-type">Product consumption</div>
               </div>
               <div class="flow-source">
-                <div class="fs-icon">🎫</div>
                 <div class="fs-name">Support module</div>
                 <div class="fs-type">Ticket volume and CSAT</div>
               </div>
               <div class="flow-source">
-                <div class="fs-icon">📋</div>
                 <div class="fs-name">Excel sheets</div>
                 <div class="fs-type">Manual health scores</div>
               </div>
@@ -256,11 +250,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">My role</div>
         <div class="block-body">
           <p>I led the initiative end to end, from discovery through to internal adoption. This meant working across data engineering, field teams, and executive stakeholders to define what the platform needed to do and how the data would flow into it. I partnered with one other PM specifically for the GTM and field rollout phase, where the volume of training and feedback calls across success teams required two people on it full time.</p>
@@ -270,11 +262,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">Approach</div>
         <div class="block-body">
           <p>The first question was not what to build. It was what data actually meant anything. Sprinklr has more than twenty products, each with its own consumption patterns. Raw usage numbers without context are noise. A customer could have high consumption driven entirely by automated rules, which looks healthy on a dashboard but signals nothing real about engagement.</p>
@@ -328,11 +318,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">What shipped</div>
         <div class="block-body">
           <p>A unified customer data platform that gave field teams, leadership, and end customers a single, coherent view of customer health for the first time. Success managers stopped building spreadsheets before every customer call. Regional leaders could assess portfolio health at a glance without waiting for reports. Customers could see their own consumption data directly, without routing requests through their success manager.</p>
@@ -347,11 +335,9 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
-      <div class="block-grid reveal">
+      <div class="block-grid">
         <div class="block-label">What I learned</div>
         <div class="block-body">
           <p>The hardest part of this project was not building the pipeline or designing the dashboard. It was earning trust with the field teams who had been burned by inaccurate data before and were skeptical that this would be any different. Every data point they questioned had to be investigated and corrected quickly, or the whole thing lost credibility.</p>
@@ -364,8 +350,8 @@
   <section class="block">
     <div class="container">
       <div class="proj-nav">
-        <a href="grn-wms.html">&larr; Previous: GRN on Mobile</a>
-        <a href="projects.html">All projects &rarr;</a>
+        <a href="grn-wms.html">Previous: GRN on Mobile</a>
+        <a href="projects.html">All projects</a>
       </div>
     </div>
   </section>
@@ -377,17 +363,12 @@
     <h2>Let's talk.</h2>
     <p>The fastest way to reach me is email. I read everything and reply to most of it.</p>
     <div class="footer-links">
-      <a href="mailto:bawayajur@gmail.com">Gmail</a>
+      <a href="mailto:bawayajur@gmail.com">bawayajur@gmail.com</a>
       <a href="https://www.linkedin.com/in/yajur-bawa" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/yaj-bot/portfolio" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <div class="footer-base">
-      <span>Yajur Bawa</span>
-      <span>Built in 2026. Still iterating, like everything else.</span>
     </div>
   </div>
 </footer>
 
-<script src="app.js"></script>
 </body>
 </html>
