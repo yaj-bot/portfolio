@@ -12,65 +12,107 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Funnel+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html">Yajur Bawa</a>
+    <nav class="navlinks">
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
 <main>
 
-  <header class="hero">
-    <picture>
-      <source media="(max-width:1000px)" srcset="img/hero-tall.jpg" width="1080" height="1230">
-      <img src="img/hero-wide.jpg" width="1536" height="1080" fetchpriority="high" alt="Yajur Bawa, smiling, in a white T-shirt">
-    </picture>
-    <div class="hero-card">
-      <h1>Hi, I'm Yajur.</h1>
-      <p>I'm a product manager at Sprinklr. After hours I build products of my own, end to end.</p>
-      <nav>
-        <a href="aina.html">Aina</a>
-        <a href="psn-india.html">PSNDeal</a>
-        <a href="#work">Work</a>
-        <a href="about.html">About</a>
-        <a href="#contact">Email</a>
-      </nav>
+  <section class="hero">
+    <div class="container hero-in">
+      <div>
+        <h1>I find the real problem, build the fix and get people to use it.</h1>
+        <p>I'm Yajur, a product manager at Sprinklr. I have been in product since 2019, across supply chain and B2B SaaS, and I build and run two products of my own.</p>
+        <div class="actions">
+          <a href="mailto:bawayajur@gmail.com">Email me</a>
+          <a href="https://www.linkedin.com/in/yajur-bawa" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <img src="img/yajur.jpg" width="480" height="480" alt="Yajur Bawa, smiling, in a white T-shirt">
     </div>
-  </header>
+  </section>
 
-  <section class="container products">
-    <article class="product">
-      <a class="shot" href="aina.html"><img src="img/aina-home.webp" width="1440" height="900" alt="Aina homepage: Tarot for Everyday Problems, with tarot cards arranged in a ring"></a>
-      <div class="product-text">
-        <h2>Aina</h2>
-        <p>Live tarot sittings with vetted human readers, at a fixed price. I'm the only product and tech person. It launched in October 2026 and did 100+ online readings and &#8377;1 lakh GMV in two months. <a href="aina.html">Read the story</a></p>
-      </div>
-    </article>
+  <section class="container skills">
+    <h2>What I'm good at, and where I proved it</h2>
+    <p>Teal is work I did at a company. Coral is a product I built myself. Pick any box for the full story.</p>
+    <table class="map">
+      <thead>
+        <tr><th><span>Skill</span></th><th scope="col"><strong>Sprinklr</strong><span>Customer data platform</span></th><th scope="col"><strong>Ula</strong><span>Supply chain</span></th><th scope="col"><strong>Aina</strong><span>Live tarot sittings</span></th><th scope="col"><strong>PSNDeal</strong><span>PlayStation price tracker</span></th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Finding the real problem</th>
+          <td class="work"><a href="project-c.html" data-at="Sprinklr">Interviewed field teams, renewal managers and CXOs</a></td>
+          <td class="work"><a href="grn-wms.html" data-at="Ula">Watched workers use the app on the warehouse floor</a></td>
+          <td></td>
+          <td class="own"><a href="psn-india.html" data-at="PSNDeal">I was the user, always missing the sale</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Turning data into decisions</th>
+          <td class="work"><a href="project-c.html" data-at="Sprinklr">Defined adoption metrics with 20+ product PMs</a></td>
+          <td class="work"><a href="automate-procurement.html" data-at="Ula">System decides when to order, how much and from whom</a></td>
+          <td></td>
+          <td class="own"><a href="psn-india.html" data-at="PSNDeal">4.4M price records show if a deal is really good</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Leading people I don't manage</th>
+          <td class="work"><a href="project-c.html" data-at="Sprinklr">Data engineering, field teams and the CTO</a></td>
+          <td class="work"><a href="automate-procurement.html" data-at="Ula">Four internal teams and a network of suppliers</a></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <tr>
+          <th scope="row">Building it myself</th>
+          <td></td>
+          <td></td>
+          <td class="own"><a href="aina.html" data-at="Aina">Only product and tech person</a></td>
+          <td class="own"><a href="psn-india.html" data-at="PSNDeal">Scraper, data model, app and alerts, built solo with AI</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Getting people to use it</th>
+          <td class="work"><a href="project-c.html" data-at="Sprinklr">Trained success teams across regions</a></td>
+          <td class="work"><a href="grn-wms.html" data-at="Ula">Three pilot warehouses to the full network in 20 days</a></td>
+          <td class="own"><a href="aina.html" data-at="Aina">100+ online readings and 2 offline events</a></td>
+          <td class="own"><a href="psn-india.html" data-at="PSNDeal">1,000+ sign-ups in 48 hours, no paid promotion</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Getting results</th>
+          <td class="work"><a href="project-c.html" data-at="Sprinklr">CTO Award within six months of joining</a></td>
+          <td class="work"><a href="automate-procurement.html" data-at="Ula">Product availability up from 85% to 95%</a></td>
+          <td class="own"><a href="aina.html" data-at="Aina">&#8377;1 lakh GMV in the first 2 months</a></td>
+          <td class="own"><a href="psn-india.html" data-at="PSNDeal">1,300 users across 67 store regions</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
 
-    <article class="product">
-      <a class="shot" href="psn-india.html"><img src="img/psndeal-home.webp" width="1310" height="1010" loading="lazy" alt="PSNDeal homepage showing the top PlayStation deals with prices and review scores"></a>
-      <div class="product-text">
-        <h2>PSNDeal</h2>
-        <p>Tells you if a PlayStation discount is actually good. It picked up 1,000+ sign-ups in 48 hours with no paid promotion. I built it alone and still run it. <a href="psn-india.html">Read the story</a></p>
-      </div>
-    </article>
-
-    <div class="work" id="work">
-      <div>
-        <span>Sprinklr</span>
-        <h3><a href="project-c.html">One view of customer health</a></h3>
-        <p>Customer data sat in five places. Now it sits in one. Won the CTO Award.</p>
-      </div>
-      <div>
-        <span>Ula</span>
-        <h3><a href="automate-procurement.html">Automated procurement</a></h3>
-        <p>Replaced gut and spreadsheets with a system. Availability rose from 85% to 95%.</p>
-      </div>
-      <div>
-        <span>Ula</span>
-        <h3><a href="grn-wms.html">Real-time warehouse inward</a></h3>
-        <p>Stock became sellable the moment a worker scanned it.</p>
-      </div>
+  <section class="container two">
+    <div>
+      <h2>How I think</h2>
+      <p>I once chose my car by running sentiment analysis on owner complaints across the whole segment before I test drove a single one.</p>
+      <p>I work the same way. I start with a hypothesis, run the smallest test that could prove me wrong, and only then scale. <a href="about.html">More about me</a></p>
+    </div>
+    <div>
+      <h2>Where I've worked</h2>
+      <dl class="facts">
+          <div><dt>Sprinklr, Product Manager</dt><dd>2024 to now</dd></div>
+          <div><dt>Ula, Product Manager</dt><dd>2022 to 2024</dd></div>
+          <div><dt>Yagna iQ, Associate PM</dt><dd>2019 to 2022</dd></div>
+          <div><dt>HSIL, Territory Manager</dt><dd>2018 to 2019</dd></div>
+        </dl>
     </div>
   </section>
 
