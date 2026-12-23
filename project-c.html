@@ -7,7 +7,7 @@
 <meta name="description" content="How Yajur Bawa built a customer data platform at Sprinklr that consolidated fragmented signals into a single health view for field teams and leadership.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -21,7 +21,7 @@
   padding:28px 24px;
 }
 .flow-label{
-  font-size:0.72rem;font-weight:600;
+  font-size:0.85rem;font-weight:600;
   color:var(--taupe);margin-bottom:20px;
 }
 .flow-sources{
@@ -40,9 +40,8 @@
   font-size:0.82rem;
   color:var(--ink);
 }
-.flow-source .fs-icon{font-size:1.2rem;margin-bottom:6px}
 .flow-source .fs-name{font-weight:600;margin-bottom:2px}
-.flow-source .fs-type{font-size:0.72rem;color:var(--taupe)}
+.flow-source .fs-type{font-size:0.85rem;color:var(--taupe)}
 
 .flow-arrow{
   text-align:center;
@@ -63,7 +62,7 @@
   font-size:0.82rem;font-weight:600;color:#fff;
 }
 .fp-sub{
-  font-size:0.72rem;color:rgba(255,255,255,0.5);margin-top:2px;
+  font-size:0.85rem;color:rgba(255,255,255,0.5);margin-top:2px;
 }
 .fp-outputs{
   display:flex;gap:8px;flex-wrap:wrap;
@@ -72,12 +71,11 @@
   background:rgba(255,255,255,0.1);
   border-radius:6px;
   padding:5px 10px;
-  font-size:0.72rem;font-weight:600;
+  font-size:0.85rem;font-weight:600;
   color:rgba(255,255,255,0.8);
-  letter-spacing:0.09em;
 }
 .fp-output.highlight{
-  background:var(--ember);color:#fff;
+  background:rgba(255,255,255,0.1);color:#fff;
 }
 
 /* ── persona cards ────────────────────────────── */
@@ -96,8 +94,8 @@
   background:var(--surface);
 }
 .persona-card .pc-role{
-  font-size:0.7rem;font-weight:600;
-  color:var(--ember);margin-bottom:8px;
+  font-size:0.85rem;font-weight:600;
+  color:var(--taupe);margin-bottom:8px;
 }
 .persona-card .pc-title{
   font-weight:600;font-size:0.95rem;color:var(--ink);margin-bottom:8px;
@@ -123,7 +121,7 @@
 }
 .tl-dot{
   width:12px;height:12px;border-radius:50%;
-  background:var(--ember);flex-shrink:0;
+  background:var(--ink);flex-shrink:0;
   margin-top:3px;
 }
 .tl-line{
@@ -134,7 +132,7 @@
 .tl-item:last-child .tl-line{display:none}
 .tl-body{}
 .tl-phase{
-  font-size:0.7rem;font-weight:600;
+  font-size:0.85rem;font-weight:600;
   color:var(--taupe);margin-bottom:6px;
 }
 .tl-title{
@@ -147,14 +145,14 @@
 /* ── award callout ────────────────────────────── */
 .award-block{
   margin-top:28px;
-  border-left:3px solid var(--ember);
+  border-top:2px solid var(--ink);
   padding:16px 20px;
   background:var(--surface);
-  border-radius:0 8px 8px 0;
+  border-radius:0;
 }
 .award-block .ab-label{
-  font-size:0.7rem;font-weight:600;
-  color:var(--ember);margin-bottom:6px;
+  font-size:0.85rem;font-weight:600;
+  color:var(--taupe);margin-bottom:6px;
 }
 .award-block .ab-text{
   font-size:0.95rem;color:var(--ink);line-height:1.6;
@@ -197,22 +195,18 @@
             <div class="flow-label">Where data lived before</div>
             <div class="flow-sources">
               <div class="flow-source">
-                <div class="fs-icon">📊</div>
                 <div class="fs-name">Salesforce</div>
                 <div class="fs-type">Purchase and ARR data</div>
               </div>
               <div class="flow-source">
-                <div class="fs-icon">⚙️</div>
                 <div class="fs-name">Sprinklr platform</div>
                 <div class="fs-type">Product consumption</div>
               </div>
               <div class="flow-source">
-                <div class="fs-icon">🎫</div>
                 <div class="fs-name">Support module</div>
                 <div class="fs-type">Ticket volume and CSAT</div>
               </div>
               <div class="flow-source">
-                <div class="fs-icon">📋</div>
                 <div class="fs-name">Excel sheets</div>
                 <div class="fs-type">Manual health scores</div>
               </div>
@@ -256,8 +250,6 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
       <div class="block-grid">
@@ -269,8 +261,6 @@
       </div>
     </div>
   </section>
-
-  <div class="container"><hr class="divider"></div>
 
   <section class="block">
     <div class="container">
@@ -328,8 +318,6 @@
     </div>
   </section>
 
-  <div class="container"><hr class="divider"></div>
-
   <section class="block">
     <div class="container">
       <div class="block-grid">
@@ -346,8 +334,6 @@
       </div>
     </div>
   </section>
-
-  <div class="container"><hr class="divider"></div>
 
   <section class="block">
     <div class="container">
